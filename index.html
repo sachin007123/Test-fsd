@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DoM Assesment</title>
+    <style>
+        body{
+         background: linear-gradient(90deg,rgba(194, 97, 250, 1) 0%, rgba(131, 58, 180, 1) 70%); text-align: center;
+        }
+        img{
+            width: 220px; align-content: center;
+        }
+        img:hover{
+            transform: translateY(-5px);
+            transition-duration: 0.6s;
+        }
+        #special{
+            color: aliceblue; font-weight: bold;
+        }
+        div{
+        margin-left: 40px;
+        }
+         button { padding: 8px 15px; margin: 5px; cursor: pointer; border-radius: 8px; background-color: royalblue;}
+          button:hover{
+            transform: translateY(-5px);
+            transition-duration: 0.6s;
+           background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <div>
+    <h1 id="shopTitle">Welcome to Movies DA</h1>
+
+    <p id="special">Today's Special Movies:Aayirathil Oruvan  </p>
+
+    <img src="Aayirathil oruvan.jpeg" id="MovieImg" alt="Movie Image">
+</div>
+
+    <!--Dom manipulation-->
+
+    <br>
+
+    <button onclick="changepost()">Change Movie Post</button>
+    <button onclick="changeTheme()">Change Theme</button>
+    <button onclick="hideButton()">Show/Hide Movies Post</button>
+
+    <!-- Dom using inner html and text content-->
+    <script>
+        function changepost() {
+            document.getElementById("special").innerHTML =
+                "Next' Special Movies: Pirates of the Cariabbian";
+            document.getElementById("MovieImg").src = "“Pirates Of The Caribbean_ The Curse Of The Black Pearl” - Movie Poster _ Part of the score of the film is included in the album _100 Best Film Classics _.jpeg";
+        }
+
+        function changeTheme() {
+            document.body.style.background = "#020024";
+            document.getElementById("shopTitle").style.color = "rgb(249, 249, 253";
+        }
+
+        function hideButton() {
+            let MovieImg= document.getElementById("MovieImg");
+
+            if (MovieImg.style.display === "none") {
+                MovieImg.style.display = "inline";
+            } else {
+                MovieImg.style.display = "none";
+            }
+        }
+    </script>
+    </script>
+</body>
+</html>
